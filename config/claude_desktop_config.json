@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "kali-pentest": {
+      "command": "npx",
+      "args": [
+        "--yes",
+        "supergateway",
+        "--streamableHttp",
+        "http://localhost:8010/mcp"
+      ]
+    }
+  }
+}
